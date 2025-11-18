@@ -2,6 +2,7 @@ import express from "express";
 import cors from "cors";
 import cookieParser from "cookie-parser";
 import authRoutes from "./routes/authRoutes.js";
+import artworkRoutes from "./routes/artworkRoutes.js";
 
 const app = express();
 
@@ -21,7 +22,7 @@ app.use(cookieParser());
 
 // Routes
 app.use("/auth", authRoutes);
-// app.use("/artworks", artworkRouter);
+app.use("/artworks", artworkRoutes);
 // app.use("/admin", adminRouter);
 
 export { app };

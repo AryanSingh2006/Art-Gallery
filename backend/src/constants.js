@@ -20,5 +20,14 @@ export const ACCESS_TOKEN_COOKIE_MAXAGE =
 export const REFRESH_TOKEN_COOKIE_MAXAGE =
   (process.env.REFRESH_TOKEN_COOKIE_MAXAGE && Number(process.env.REFRESH_TOKEN_COOKIE_MAXAGE)) || 7 * 24 * 60 * 60 * 1000; // 7 days
 
+// Cloudinary Configuration
+export const CLOUDINARY_NAME = process.env.CLOUDINARY_NAME;
+export const CLOUDINARY_API_KEY = process.env.CLOUDINARY_API_KEY;
+export const CLOUDINARY_API_SECRET = process.env.CLOUDINARY_API_SECRET;
+
+// Upload Configuration
+export const MAX_FILE_SIZE = 10 * 1024 * 1024; // 10MB
+export const ALLOWED_EXTENSIONS = ["jpg", "jpeg", "png", "gif", "webp"];
+
 // CORS Configuration
 export const CORS_ORIGIN = process.env.CORS_ORIGIN || "http://localhost:3000";
