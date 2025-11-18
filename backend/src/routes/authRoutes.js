@@ -1,0 +1,15 @@
+import express from "express";
+import {
+  userRegister,
+  userLogin,
+  userLogout,
+} from "../controllers/authController.js";
+
+const router = express.Router();
+
+// User Routes
+router.post("/register", userRegister);
+router.post("/login", userLogin);
+router.post("/logout", userLogout);
+
+export default router;
